@@ -1,2 +1,3 @@
-# A galaxy created with three.js
+# threejs-galaxy
+A galaxy created with three.js
  
